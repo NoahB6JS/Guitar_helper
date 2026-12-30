@@ -1,4 +1,43 @@
-song_id,title,artist,difficulty,tuning,bpm,chords
-1,Wonderwall,Oasis,Easy,Standard,87,Em7 G Dsus4 A7
-2,Let Her Go,Passenger,Easy,Standard,75,G D Em C
-3,Perfect,Ed Sheeran,Easy,Standard,95,G Em C D
+song_id,title,artist,album,difficulty,tuning,bpm,chords
+1,Wonderwall,Oasis,Wonderwall.webp,Easy,Standard,87,Em7 G Dsus4 A7
+2,Let Her Go,Passenger,all_the_little_lights.webp,Medium,Standard,75,G D Em C
+3,Perfect,Ed Sheeran,divide.webp,Hard,Standard,95,G Em C D
+4,A Horse with No Name,America,america.webp,Easy,Standard,123,Em D6add9
+5,Knockin' on Heaven's Door,Bob Dylan,pat_garrett_and_billy_the_kid.webp,Easy,Standard,69,G D Am C
+6,Three Little Birds,Bob Marley and The Wailers,exodus.webp,Easy,Standard,74,A D E
+7,Stand by Me,Ben E. King,dont_play_that_song.webp,Easy,Standard,118,A F#m D E
+8,Love Me Do,The Beatles,please_please_me.webp,Easy,Standard,148,G C D
+9,Zombie,The Cranberries,no_need_to_argue.webp,Easy,Standard,84,Em C G D
+10,Riptide,Vance Joy,dream_your_life_away.webp,Easy,Standard,102,Am G C
+11,Achy Breaky Heart,Billy Ray Cyrus,some_gave_all.webp,Easy,Standard,121,A E
+12,Dreams,Fleetwood Mac,rumours.webp,Easy,Standard,120,F G
+13,Bad Moon Rising,Creedence Clearwater Revival,green_river.webp,Easy,Standard,179,D A G
+14,Ho Hey,The Lumineers,the_lumineers.webp,Easy,Standard,80,C F Am G
+15,Shotgun,George Ezra,staying_at_tamaras.webp,Easy,Standard,116,F Bb Dm C
+16,I'm Yours,Jason Mraz,we_sing_we_dance_we_steal_things.webp,Medium,Standard,76,G D Em C
+17,Creep,Radiohead,pablo_honey.webp,Medium,Standard,92,G B C Cm
+18,Wish You Were Here,Pink Floyd,wish_you_were_here.webp,Medium,Standard,61,C D Am G
+19,Hey There Delilah,Plain White T's,all_that_we_needed.webp,Medium,Standard,104,D F#m Bm G A
+20,Fast Car,Tracy Chapman,tracy_chapman.webp,Medium,Standard,104,Cmaj7 G Em D
+21,Mr. Brightside,The Killers,hot_fuss.webp,Medium,Standard,148,D Dsus4 G
+22,Wonderful Tonight,Eric Clapton,slowhand.webp,Medium,Standard,95,G D C
+23,Hallelujah,Jeff Buckley,grace.webp,Medium,Standard,60,C Am F G E7
+24,Sweet Home Alabama,Lynyrd Skynyrd,second_helping.webp,Medium,Standard,98,D C G
+25,Chasing Cars,Snow Patrol,eyes_open.webp,Medium,Standard,104,A E D
+26,Use Somebody,Kings of Leon,only_by_the_night.webp,Medium,Standard,137,C Em Am F
+27,Thinking Out Loud,Ed Sheeran,multiply.webp,Medium,Standard,79,D D/F# G A
+28,Dakota,Stereophonics,language_sex_violence_other.webp,Medium,Standard,148,E B C#m A
+29,Hotel California,Eagles,hotel_california.webp,Hard,Standard,74,Bm F# A E G D Em
+30,Stairway to Heaven,Led Zeppelin,led_zeppelin_iv.webp,Hard,Standard,82,Am C D F G
+31,Blackbird,The Beatles,the_beatles.webp,Hard,Standard,94,G Am7 C
+32,Nothing Else Matters,Metallica,metallica.webp,Hard,Standard,142,Em D C G B7
+33,Tears in Heaven,Eric Clapton,rush_soundtrack.webp,Hard,Standard,78,A E F#m D
+34,Dust in the Wind,Kansas,point_of_know_return.webp,Hard,Standard,94,C Am G Dm
+35,Sultans of Swing,Dire Straits,dire_straits.webp,Hard,Standard,148,Dm C Bb A
+36,Under the Bridge,Red Hot Chili Peppers,blood_sugar_sex_magik.webp,Hard,Standard,85,E B C#m A
+37,Little Wing,The Jimi Hendrix Experience,axis_bold_as_love.webp,Hard,Eb Standard,70,Em G Am Bm C
+38,Sweet Child o' Mine,Guns N' Roses,appetite_for_destruction.webp,Hard,Eb Standard,125,D C G
+39,Johnny B. Goode,Chuck Berry,chuck_berry_is_on_top.webp,Hard,Standard,168,A D E
+40,Layla,Derek and the Dominos,layla_and_other_assorted_love_songs.webp,Hard,Standard,116,Dm Bb C
+41,More Than Words,Extreme,pornograffitti.webp,Hard,Eb Standard,92,G Cadd9 Am7 D
+42,Scar Tissue,Red Hot Chili Peppers,californication.webp,Hard,Standard,88,Dm C F
